@@ -1,1 +1,0 @@
-Ercan Polat
