@@ -32,9 +32,20 @@ Consider using instead....
 ## 4. Prototype
 ### Specify the kind of objects to create using a prototypical instance, and create new objects by copying this prototype.
 --------------
+Use the Prototype pattern when…
+You want to:
+* Hide concrete classes from the client.
+* Add and remove new classes (via prototypes) at runtime.
+* Keep the number of classes in the system to a minimum.
+* Adapt to changing structures of data at runtime.
 ## 5. Singleton
 ### Ensure a class has only one instance and provide a global point of access to it.
 --------------
+Use the Singleton pattern when …
+* You need to ensure there is only one instance of a class.
+* Controlled access to that instance is essential.
+* You might need more than one instance at a later stage.
+* The control should be localized in the instantiated class, not in some other mechanism.
 ***
 
 # 2. Structural Patterns:
